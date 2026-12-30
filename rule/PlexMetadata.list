@@ -5,9 +5,3 @@ DOMAIN,images.plex.tv
 
 # Plex TV Themes
 DOMAIN,tvthemes.plexapp.com
-
-# TMDB Metadata
-DOMAIN,api.themoviedb.org
-
-# TMDB Posters / Backdrops
-DOMAIN,image.tmdb.org
